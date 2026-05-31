@@ -1,0 +1,7 @@
+build/
+__pycache__/
+venv/
+.pio/
+.vscode/
+spiffs_image.bin
+video_data.h
