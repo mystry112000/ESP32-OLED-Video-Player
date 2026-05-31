@@ -156,15 +156,6 @@ esptool --chip esp32 --port COM_PORT --baud 921600 write_flash -z 0x290000 spiff
 
 ---
 
-## Credits
-
-- [ESP32_BadApple](https://github.com/hackffm/ESP32_BadApple) by Hackerspace-FFM
-- [ESP32_Video_Display](https://github.com/younes-makhchan/ESP32_Video_Display) by younes-makhchan
-- [Adafruit GFX Library](https://github.com/adafruit/Adafruit-GFX-Library)
-- [SH1106 Library](https://github.com/jakiki6/SH1106)
-
----
-
 <p align="center">
   Made with ❤️ for the ESP32 & OLED community
 </p>
